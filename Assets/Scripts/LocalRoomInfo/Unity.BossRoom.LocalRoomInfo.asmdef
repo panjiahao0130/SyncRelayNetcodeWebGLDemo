@@ -1,0 +1,19 @@
+{
+    "name": "Unity.BossRoom.LocalRoomInfo",
+    "rootNamespace": "",
+    "references": [
+        "Unity.BossRoom.Infrastructure",
+        "VContainer",
+        "Unity.Netcode.Runtime",
+        "Unity.Sync.Relay"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

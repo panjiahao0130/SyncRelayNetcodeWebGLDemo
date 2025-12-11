@@ -1,0 +1,25 @@
+{
+    "name": "Unity.BossRoom.ApplicationLifecycle",
+    "rootNamespace": "",
+    "references": [
+        "Unity.BossRoom.Gameplay",
+        "Unity.BossRoom.ApplicationLifecycle.Messages",
+        "Unity.BossRoom.Infrastructure",
+        "Unity.BossRoom.LocalRoomInfo",
+        "Unity.Netcode.Runtime",
+        "Unity.Collections",
+        "Unity.BossRoom.Utils",
+        "Unity.BossRoom.ConnectionManagement",
+        "VContainer",
+        "VContainer.EnableCodeGen"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
